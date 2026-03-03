@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Janaes Kitchen</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #fffaf5;
+    color: #333;
+}
+
+header {
+    background-color: #c0392b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #e74c3c;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    background-image: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.menu-item {
+    background: white;
+    margin: 15px auto;
+    padding: 20px;
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+footer {
+    background-color: #c0392b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+button {
+    background-color: #c0392b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #e74c3c;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Janaes Kitchen</h1>
+    <p>Delicious Home-Cooked Meals Made With Love</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Fresh. Flavorful. Homemade.</h1>
+    <p>Experience the taste of comfort food at its best.</p>
+    <button onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">
+        View Our Menu
+    </button>
+</section>
+
+<section id="about" class="section">
+    <h2>About Janaes Kitchen</h2>
+    <p>
+        At Janaes Kitchen, we specialize in fresh, homemade meals prepared daily.
+        Our mission is to bring families together through flavorful food and warm hospitality.
+    </p>
+</section>
+
+<section id="menu" class="section">
+    <h2>Our Popular Dishes</h2>
+
+    <div class="menu-item">
+        <h3>Grilled Chicken Plate</h3>
+        <p>Juicy grilled chicken served with rice and seasonal vegetables.</p>
+    </div>
+
+    <div class="menu-item">
+        <h3>Southern Fried Fish</h3>
+        <p>Crispy fried fish served with fries and homemade tartar sauce.</p>
+    </div>
+
+    <div class="menu-item">
+        <h3>Classic Mac & Cheese</h3>
+        <p>Rich and creamy baked macaroni and cheese.</p>
+    </div>
+
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>Email: info@janaeskitchen.com</p>
+    <p>Phone: (123) 456-7890</p>
+    <p>Follow us on social media for daily specials!</p>
+</section>
+
+<footer>
+    <p>© 2026 Janaes Kitchen | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
